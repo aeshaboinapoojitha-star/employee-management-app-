@@ -1,0 +1,32 @@
+
+# Eclipse workspace
+.metadata/
+.settings/
+.project
+.classpath
+
+# Java / Maven build files
+**/target/
+*.class
+*.jar
+
+# Node / React dependencies
+**/node_modules/
+**/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
